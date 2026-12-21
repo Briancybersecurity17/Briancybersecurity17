@@ -4,7 +4,7 @@
 
 > Un chico común intentando progresar en ciberseguridad.
 
-<p align="center"><img src="https://typing-svg.demolab.com?font=Consolas&weight=600&size=20&duration=3000&pause=1000&color=3fb950&center=true&vCenter=true&width=560&lines=deteccion+investigacion+y+respuesta;Python+%C2%B7+Linux+%C2%B7+Git;aprendiendo+todo+el+dia" alt="typing"></p>
+<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Consolas&weight=600&size=20&duration=3000&pause=1000&color=3fb950&center=true&vCenter=true&width=560&lines=deteccion+investigacion+y+respuesta;Python+%C2%B7+Linux+%C2%B7+Git;aprendiendo+todo+el+dia" alt="typing"></p>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
