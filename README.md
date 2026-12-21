@@ -11,8 +11,20 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![SOC](https://img.shields.io/badge/SOC-Analyst%20Nvl2-3fb950?style=flat-square)
+![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-4da3ff?style=flat-square)
 
 ---
+
+### Sobre mí
+
+Analista Jr. en Ciberseguridad con formación certificada por Google, ISC2 y Cisco, y Técnico
+Superior en Seguridad Informática (Teclab). Completé el Bootcamp Analista SOC de Comunidad Dojo /
+WoSEC Panamá (24 hs), practicando triage de alertas, descarte de falsos positivos y respuesta ante
+incidentes en consolas tipo SIEM.
+
+Me muevo entre el análisis de logs y tráfico (Splunk, Wireshark), el mapeo de amenazas a
+MITRE ATT&CK y la documentación de cada hallazgo. Programo en Python y me interesa la
+automatización aplicada a la detección.
 
 ### Lo que uso
 
@@ -20,6 +32,28 @@
 - **Linux** — entorno de trabajo, lectura de logs y forense ligero
 - **Git / GitHub** — control de versiones y colaboración
 - **APIs de IA** — asistencia en el triage y la detección de alertas
+
+### Formación y certificaciones
+
+- Técnico Superior en Seguridad Informática — Teclab (2024)
+- Bootcamp Analista SOC — Comunidad Dojo / WoSEC Panamá (2026)
+- Ciberseguridad en la Nube — Google (2026)
+- Certificado Profesional en Ciberseguridad — Google / Coursera (2025)
+- CC Certificado en Ciberseguridad — ISC2 (2025)
+- Analista de Datos — Google (2025)
+- Analista Jr. en Ciberseguridad — Cisco NetAcad (2024)
+
+### Proyectos
+
+- **[AEGIS](https://github.com/Briancybersecurity17/proyecto_final_SocAnalystNvl2_Aegis)** — app
+  web de análisis de registros de seguridad: correlación de eventos, dashboard con KPIs, mapeo
+  MITRE ATT&CK (706 técnicas) y asistente con IA (RAG) que cita los registros. React, TypeScript,
+  FastAPI; 552 pruebas.
+- **[Simulador SOC](https://github.com/Briancybersecurity17/Practicas_Analista_SOC)** — práctica
+  deliberada con queries reales de SIEM (KQL/SPL) sobre datasets simulados: investigación de
+  alertas, contención, escalado y evaluación contra rúbrica L2.
+- **[NetGuardian](https://github.com/Briancybersecurity17/NetGuardian)** — análisis local de
+  archivos y conexiones TCP, con validación de contraseñas contra Have I Been Pwned.
 
 ### GitHub Stats
 
