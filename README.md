@@ -1,5 +1,7 @@
 ![banner](banner.svg)
 
+**Español** · [English](README.en.md)
+
 **Analista SOC · Nivel 2** · Argentina
 
 > Un chico común intentando progresar en ciberseguridad.
